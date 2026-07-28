@@ -16,4 +16,4 @@
 ---
 
 ### 📊 GitHub Stats
-![Ruohao's GitHub stats](https://github-readme-stats.vercel.app/api?username=Leo20220902&show_icons=true&theme=dark)
+<img src="https://github-readme-stats.vercel.app/api?username=Leo20220902&show_icons=true&theme=dark" alt="Ruohao's GitHub stats" />
