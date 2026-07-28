@@ -8,17 +8,12 @@
 
 **Goal:** Building intelligent systems and solving real-world problems
 
-<br>
 
 **You can reach me here:**
 * 📧 **Gmail:** leoayswang@gmail.com
 * 🐙 **GitHub:** [@Leo20220902](https://github.com/Leo20220902)
 
-<br><br>
 
----
 
-### 📊 GitHub Overview
 
-![GitHub Stats](https://streak-stats.demolab.com?user=Leo20220902&theme=dark&hide_border=true)
 
