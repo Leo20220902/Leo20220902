@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Ruohao Wang 👋
 
-<!--
-**Leo20220902/Leo20220902** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🤖 About Me
+- 🎓 **AI Student** exploring Machine Learning, Deep Learning, and LLMs.
+- 💡 Passionate about building intelligent systems and solving real-world problems.
+- 🚀 Currently working on AI/CS coursework and personal projects.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+### 🛠️ Tech Stack & Tools
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-FFD21E?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+---
+
+### 📊 GitHub Stats
+![Ruohao's GitHub stats](https://github-readme-stats.vercel.app/api?username=Leo20220902&show_icons=true&theme=dark)
