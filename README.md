@@ -1,5 +1,5 @@
 <a href="#">
-  <img align="right" src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/master/assets/Cool-Coding-Animated-GIF.gif" width="45%" alt="Coding GIF" />
+  <img align="right" src="https://media.tenor.com/2s452fA66xIAAAAC/side-eye-dog-suspicious-look.gif" width="40%" alt="Dog Side Eye GIF" />
 </a>
 
 ## I'm Ruohao Wang 👋
