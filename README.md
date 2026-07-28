@@ -1,8 +1,6 @@
-<a href="#">
-  <img align="right" src="https://media.tenor.com/2s452fA66xIAAAAC/side-eye-dog-suspicious-look.gif" width="40%" alt="Dog Side Eye GIF" />
-</a>
+<img align="right" src="https://media.tenor.com/2s452fA66xIAAAAC/side-eye-dog-suspicious-look.gif" width="280" />
 
-## I'm Ruohao Wang 👋
+# I'm Ruohao Wang 👋
 
 **Also known as:** Leo
 
@@ -10,17 +8,16 @@
 
 **Goal:** Building intelligent systems and solving real-world problems
 
-<br/>
+<br>
 
 **You can reach me here:**
-* 📧 **Gmail:** <a href="mailto:leoayswang@gmail.com">leoayswang@gmail.com</a>
+* 📧 **Gmail:** leoayswang@gmail.com
 * 🐙 **GitHub:** [@Leo20220902](https://github.com/Leo20220902)
 
-<br clear="both" />
+<br><br>
 
 ---
 
 ### 📊 GitHub Overview
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Leo20220902&show_icons=true&theme=default&hide_border=true" width="100%" />
-</p>
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Leo20220902&show_icons=true&theme=dark&hide_border=true)
