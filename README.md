@@ -2,16 +2,13 @@
 
 # I'm Ruohao Wang 👋
 
-**Also known as:** Leo
 
 **Identity:** AI Student | Focused on LLM & NLP
-
-**Goal:** Building intelligent systems and solving real-world problems
 
 
 **You can reach me here:**
 * 📧 **Gmail:** leoayswang@gmail.com
-* 🐙 **GitHub:** [@Leo20220902](https://github.com/Leo20220902)
+
 
 
 
